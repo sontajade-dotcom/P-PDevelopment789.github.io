@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บริษัท พีแอนด์พี ดีเวลลอปเม้นท์ 789 จำกัด | ผู้เชี่ยวชาญงานลาดยางมะตอยและงานดิน</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#0B1B3D',
+                            navyLight: '#152954',
+                            gold: '#D4AF37',
+                            goldHover: '#B89327',
+                            lightBg: '#F4F7FA'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Prompt', 'Kanit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Prompt', sans-serif; }
+        .hero-overlay { background: linear-gradient(rgba(11, 27, 61, 0.85), rgba(11, 27, 61, 0.7)); }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+    <nav class="fixed w-full z-50 bg-brand-navy text-white shadow-lg border-b border-brand-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center border-2 border-brand-gold shadow-md">
+                        <span class="text-brand-navy font-bold text-xl tracking-wider">P&P</span>
+                    </div>
+                    <div>
+                        <span class="block text-lg font-bold tracking-wide text-brand-gold">P&P DEVELOPMENT 789</span>
+                        <span class="block text-xs text-gray-300">บริษัท พีแอนด์พี ดีเวลลอปเม้นท์ 789 จำกัด</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#home" class="hover:text-brand-gold transition duration-300">หน้าแรก</a>
+                    <a href="#about" class="hover:text-brand-gold transition duration-300">เกี่ยวกับเรา</a>
+                    <a href="#services" class="hover:text-brand-gold transition duration-300">บริการของเรา</a>
+                    <a href="#portfolio" class="hover:text-brand-gold transition duration-300">ผลงานของเรา</a>
+                    <a href="#contact" class="bg-brand-gold text-brand-navy px-4 py-2 rounded font-semibold hover:bg-brand-goldHover transition duration-300 shadow">ติดต่อเรา</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-navyLight border-t border-brand-gold/10 px-4 pt-2 pb-4 space-y-2">
+            <a href="#home" class="block py-2 text-gray-200 hover:text-brand-gold">หน้าแรก</a>
+            <a href="#about" class="block py-2 text-gray-200 hover:text-brand-gold">เกี่ยวกับเรา</a>
+            <a href="#services" class="block py-2 text-gray-200 hover:text-brand-gold">บริการของเรา</a>
+            <a href="#portfolio" class="block py-2 text-gray-200 hover:text-brand-gold">ผลงานของเรา</a>
+            <a href="#contact" class="block py-2 bg-brand-gold text-brand-navy text-center rounded font-semibold">ติดต่อเรา</a>
+        </div>
+    </nav>
+
+    <header id="home" class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=1920');">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative max-w-5xl mx-auto px-4 text-center text-white z-10 pt-20">
+            <span class="inline-block bg-brand-gold/20 border border-brand-gold text-brand-gold px-4 py-1.5 rounded-full text-sm font-semibold tracking-wider mb-4 uppercase">Asphaltic Concrete Specialist</span>
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                ผู้นำด้านงานผิวทางแอสฟัลต์คอนกรีต <br class="hidden sm:inline">และงานโครงสร้างพื้นฐานที่ได้มาตรฐาน
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-300 italic mb-10 max-w-3xl mx-auto font-light">
+                “มุ่งมั่นพัฒนาอย่างต่อเนื่อง เพราะคุณภาพต้องมาก่อนเสมอ” <br>
+                <span class="text-xs tracking-wider not-italic text-gray-400 block mt-1">(Committed to continuous development, because quality always comes first.)</span>
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#services" class="w-full sm:w-auto bg-brand-gold text-brand-navy font-bold px-8 py-4 rounded shadow-lg hover:bg-brand-goldHover transition duration-300 text-center">ดูบริการของเรา</a>
+                <a href="#contact" class="w-full sm:w-auto bg-transparent border-2 border-white text-white font-bold px-8 py-4 rounded hover:bg-white hover:text-brand-navy transition duration-300 text-center">ติดต่อประเมินราคาฟรี</a>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white/50 text-xs text-center animate-bounce hidden sm:block">
+            <span class="block mb-2">เลื่อนลงเพื่อดูเพิ่มเติม</span>
+            <i class="fa-solid fa-chevron-down text-lg"></i>
+        </div>
+    </header>
+
+    <section class="bg-brand-navy text-white py-12 border-y-4 border-brand-gold">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-2">
+                    <div class="text-brand-gold text-3xl sm:text-4xl font-bold mb-2">2011</div>
+                    <p class="text-sm text-gray-300">เชี่ยวชาญยาวนานตั้งแต่ปี 2011 - ปัจจุบัน</p>
+                </div>
+                <div class="p-2">
+                    <div class="text-brand-gold text-3xl sm:text-4xl font-bold mb-2">100%</div>
+                    <p class="text-sm text-gray-300">เครื่องจักรครบวงจรในทีมเดียว</p>
+                </div>
+                <div class="p-2">
+                    <div class="text-brand-gold text-3xl sm:text-4xl font-bold mb-2">มล.บ.</div>
+                    <p class="text-sm text-gray-300">ทุนจดทะเบียน 1,000,000 บาท</p>
+                </div>
+                <div class="p-2">
+                    <div class="text-brand-gold text-3xl sm:text-4xl font-bold mb-2"><i class="fa-solid fa-shield-halved"></i></div>
+                    <p class="text-sm text-gray-300">มาตรฐานกรมทางหลวงชนบท</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-brand-lightBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="flex items-center space-x-2">
+                        <span class="w-12 h-0.5 bg-brand-gold"></span>
+                        <span class="text-brand-gold font-bold uppercase tracking-wider text-sm">About Our Company</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-brand-navy">รากฐานที่แข็งแกร่ง จากทีมงานมืออาชีพ</h2>
+                    <p class="text-gray-600 leading-relaxed text-justify">
+                        <strong>บริษัท พีแอนด์พี ดีเวลลอปเม้นท์ 789 จำกัด (P&P Development 789 Co.,Ltd.)</strong> ก่อตั้งขึ้นด้วยความมุ่งมั่นที่จะยกระดับมาตรฐานงานก่อสร้างทางและการปรับสภาพผิวทางในประเทศไทย ด้วยทุนจดทะเบียนและทุนชำระแล้ว 1,000,000 บาท (เลขทะเบียนนิติบุคคล: 0105563067032)
+                    </p>
+                    <p class="text-gray-600 leading-relaxed text-justify">
+                        ภายใต้การบริหารงานโดย <strong>คุณปรัชวุฒิ นาแหยม (เบิร์ด นาแหยม แมคโคร)</strong> เราเติบโตอย่างมั่นคงผ่านการได้รับความไว้วางใจจากโครงการอสังหาริมทรัพย์ ห้างสรรพสินค้าชั้นนำ และหน่วยงานราชการมากมาย เราเชื่อมั่นว่า <span class="text-brand-navy font-semibold">"ถนนและพื้นผิวทางที่ดี คือรากฐานสำคัญของการคมนาคมและการใช้ชีวิตที่ปลอดภัย"</span>
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                        <div class="flex items-start space-x-3 bg-white p-4 rounded shadow-sm border-l-4 border-brand-navy">
+                            <i class="fa-solid fa-calculator text-brand-gold text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-brand-navy">ประเมินราคาแม่นยำ</h4>
+                                <p class="text-xs text-gray-500 mt-1">ควบคุมต้นทุนโดยทีมงานมืออาชีพ งบประมาณไม่บานปลาย</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white p-4 rounded shadow-sm border-l-4 border-brand-navy">
+                            <i class="fa-solid fa-truck-pickup text-brand-gold text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-brand-navy">เครื่องจักรครบวงจร</h4>
+                                <p
